@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Singh - CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Tailwind gray-100 */
+        }
+        .container {
+            max-width: 8.5in; /* Standard US Letter width */
+            margin: 2rem auto;
+            background-color: #ffffff;
+            border-radius: 0.375rem; /* 6px */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem; /* 40px */
+        }
+        .header-name {
+            font-size: 2.25rem; /* 36px */
+            font-weight: 700;
+            color: #111827; /* gray-900 */
+            text-align: center;
+        }
+        .header-contact {
+            font-size: 0.9rem; /* 14px */
+            color: #374151; /* gray-700 */
+            text-align: center;
+            margin-top: 0.5rem; /* 8px */
+            border-bottom: 2px solid #e5e7eb; /* gray-200 */
+            padding-bottom: 1rem; /* 16px */
+            margin-bottom: 1.5rem; /* 24px */
+        }
+        
+        .cv-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .cv-table tr {
+            border-bottom: 1px solid #e5e7eb; /* gray-200 */
+        }
+
+        .cv-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .cv-table th {
+            width: 30%;
+            padding: 1rem 1.5rem;
+            vertical-align: top;
+            text-align: left;
+            font-size: 1rem; /* 16px */
+            font-weight: 600;
+            color: #111827; /* gray-900 */
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background-color: #f9fafb; /* gray-50 */
+            border-right: 1px solid #e5e7eb; /* gray-200 */
+        }
+        
+        .cv-table td {
+            width: 70%;
+            padding: 1.5rem;
+            vertical-align: top;
+            text-align: left;
+            color: #374151; /* gray-700 */
+        }
+
+        .item {
+            margin-bottom: 1.25rem; /* 20px */
+        }
+        .item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+        .item-title {
+            font-size: 1rem; /* 16px */
+            font-weight: 600;
+            color: #1f2937; /* gray-800 */
+        }
+        .item-duration {
+            font-style: italic;
+            font-size: 0.9rem; /* 14px */
+            color: #4b5563; /* gray-600 */
+            flex-shrink: 0;
+            margin-left: 1rem;
+        }
+        .item-subtitle {
+            font-size: 0.9rem; /* 14px */
+            font-style: italic;
+            color: #4b5563; /* gray-600 */
+            margin-bottom: 0.25rem; /* 4px */
+        }
+        .item-bullets {
+            list-style-type: disc;
+            padding-left: 1.5rem; /* 24px */
+            margin-top: 0.5rem; /* 8px */
+            font-size: 0.95rem; /* 15px */
+        }
+        .item-bullets li {
+            margin-bottom: 0.375rem; /* 6px */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1 class="header-name">Shivam singh</h1>
+            <div class="header-contact">
+                +91 6206766602 | Shivamsinghktr9@gmail.com | <a href="https://www.linkedin.com/in/shivam-singh-84a0a0183" target="_blank" class="text-blue-600 hover:underline">LinkedIn Profile</a>
+            </div>
+        </header>
+
+        <main>
+            <table class="cv-table">
+                <tbody>
+                    <!-- Academic Profile Section -->
+                    <tr>
+                        <th>Academic Profile</th>
+                        <td>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Bachelor of Laws (LL.B.)</span>
+                                    <span class="item-duration">(2024-Pursuing)</span>
+                                </div>
+                                <div class="item-subtitle">Law Center 2, Faculty of Law, University of Delhi</div>
+                                <ul class="item-bullets">
+                                    <li>Secured 61% in First Year</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Bachelor of Arts (English Hons)</span>
+                                    <span class="item-duration">(2020-2023)</span>
+                                </div>
+                                <div class="item-subtitle">Indira Gandhi National Open University (I.G.N.O.U)</div>
+                                <ul class="item-bullets">
+                                    <li>Gained 63% Aggregate</li>
+                                </ul>
+                            </div>
+
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Class XII (Science)</span>
+                                    <span class="item-duration">(2020)</span>
+                                </div>
+                                <div class="item-subtitle">GBPS Mohali, CBSE Board</div>
+                                <ul class="item-bullets">
+                                    <li>Secured 74%</li>
+                                </ul>
+                            </div>
+
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Class X</span>
+                                    <span class="item-duration">(2018)</span>
+                                </div>
+                                <div class="item-subtitle">Don Bosco School, Katihar, ICSE Board</div>
+                                <ul class="item-bullets">
+                                    <li>Secured 78%</li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Internship Experience Section -->
+                    <tr>
+                        <th>Internship Experience</th>
+                        <td>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Project Saathi 1.0</span>
+                                    <span class="item-duration">(Oct 2024 - June 2025)</span>
+                                </div>
+                                <div class="item-subtitle">Intern</div>
+                                <ul class="item-bullets">
+                                    <li>Conducted legal research and drafted blog posts on various legal topics.</li>
+                                    <li>Gained practical experience through court and Lok Adalat visits.</li>
+                                    <li>Attended the News 18 youth conference, with opportunities to interact with leaders.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Nyaysarthak</span>
+                                     <span class="item-duration">(Sept 2024)</span>
+                                </div>
+                                <div class="item-subtitle">Intern (Online)</div>
+                                <ul class="item-bullets">
+                                    <li>Involved in the study and research of the new criminal laws, analyzing their pros and cons.</li>
+                                </ul>
+                            </div>
+
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Jus Corpus</span>
+                                </div>
+                                <div class="item-subtitle">Intern (Online)</div>
+                                <ul class="item-bullets">
+                                    <li>Gained experience in legal research and blog writing concerning various legal issues.</li>
+                                </ul>
+                            </div>
+
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Hamari Pahchan NGO</span>
+                                    <span class="item-duration">(July 2024)</span>
+                                </div>
+                                <div class="item-subtitle">Legal Research Intern</div>
+                                <ul class="item-bullets">
+                                    <li>Conducted legal research focused on juvenile rights in India.</li>
+                                    <li>Gained firsthand experience working for the rights of children without access to proper education and food.</li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Positions of Responsibility Section -->
+                    <tr>
+                        <th>Positions of Responsibility</th>
+                        <td>
+                             <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Core Committee Member</span>
+                                    <span class="item-duration">(Present)</span>
+                                L</div>
+                                <div class="item-subtitle">Project Saksham 3.0</div>
+                            </div>
+                             <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Core Committee Member & Active Member</span>
+                                    <span class="item-duration">(Sept 2024 - May 2025)</span>
+                                </div>
+                                <div class="item-subtitle">Legal Aid Society, Law Center 2</div>
+                                 <ul class="item-bullets">
+                                    <li>Participated in various outreach programs.</li>
+                                </ul>
+                            </div>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">HP World National Conference</span>
+                                </div>
+                                <div class="item-subtitle">Volunteer</div>
+                                <ul class="item-bullets">
+                                    <li>Volunteered at the conference on "The changing face of the legal field with the introduction of AI and technology."</li>
+                                </ul>
+                            </div>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">National Conference, Law Center 2, University of Delhi</span>
+                                </div>
+                                <div class="item-subtitle">Volunteer</div>
+                                <ul class="item-bullets">
+                                    <li>Volunteered and participated in discussions at the conference on "Navigating Legal Frontiers in India: Recent Trends."</li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Projects & Publications Section -->
+                    <tr>
+                        <th>Projects & Publications</th>
+                        <td>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Fanatixx Publications</span>
+                                </div>
+                                <div class="item-subtitle">Compiler & Publisher (Project)</div>
+                                <ul class="item-bullets">
+                                    <li>Compiled and published the poetry collection "Spectrum of Thoughts".</li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Courses & Certifications Section -->
+                    <tr>
+                        <th>Courses & Certifications</th>
+                        <td>
+                            <div class="item">
+                                <div class="item-header">
+                                    <span class="item-title">Advanced Diploma in Computer Applications (ADCA)</span>
+                                    <span class="item-duration">(2023)</span>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Skills Section -->
+                    <tr>
+                        <th>Skills</th>
+                        <td>
+                            <ul class="item-bullets">
+                                <li>Legal Research</li>
+                                <li>Writing and Drafting</li>
+                                <li>Teamwork and Collaboration</li>
+                                <li>Critical Thinking Skills</li>
+                                <li>Communication Skills</li>
+                                <li>Proactive and Self-motivated</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+</body>
+</html>
+
